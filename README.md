@@ -4,7 +4,7 @@
 
 I'm a developer who believes technology should make life simpler, not more complicated.
 
-I enjoy exploring ideas, experimenting with technologies, and turning problems into practical solutions. For me, programming isn't just about writing code; it's about understanding challenges and finding better ways to solve them.
+I enjoy exploring ideas, experimenting with technologies, and turning problems into practical solutions. For me, programming isn't just about writing code, it's about understanding challenges and finding better ways to solve them.
 
 ### 💡 My Philosophy
 
@@ -15,8 +15,9 @@ I enjoy exploring ideas, experimenting with technologies, and turning problems i
 
 ### 🛠️ Areas of Interest
 
-- Software Development
 - Artificial Intelligence & Machine Learning
+- Game Programming
+- Software Development
 - Web Development
 - Automation & Developer Tools
 - Creative Technology
@@ -25,7 +26,7 @@ I enjoy exploring ideas, experimenting with technologies, and turning problems i
 
 A collection of my projects, experiments, personal tools, and ideas brought to life through code.
 
-Some are practical solutions to everyday problems; others are opportunities to explore new technologies and push my boundaries.
+Some are practical solutions to everyday problems, others are opportunities to explore new technologies and push my boundaries.
 
 ---
 
